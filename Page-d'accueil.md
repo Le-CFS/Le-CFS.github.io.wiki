@@ -4,7 +4,7 @@
 
 Menu
 
-Slider
+[Slider](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Slider)
 
 News
 
