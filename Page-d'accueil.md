@@ -1,4 +1,6 @@
-Bouton Inscription rapide
+[Bouton Se connecter - MyCfs](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Bouton-Se-connecter---MyCFS)
+
+[Bouton Inscription Rapide](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Bouton-Inscription-rapide)
 
 Menu
 
