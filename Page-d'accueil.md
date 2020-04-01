@@ -8,13 +8,13 @@ Menu
 
 News
 
-Sélection du CFS
+[Sélection du CFS](https://github.com/Le-CFS/Le-CFS.github.io/wiki/S%C3%A9lection-du-CFS)
 
-Slogan
+[Slogan](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Slogan)
 
-Stages à la Une
+[Stages à la Une](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Stages-%C3%A0-la-Une)
 
-Banner
+[Banner](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Banner-anniversaire)
 
 Nos activités
 
