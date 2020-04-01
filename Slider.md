@@ -41,10 +41,10 @@ Lien vers lequel les utilisateurs vont arriver en cliquant sur l'image. Le lien 
 
 ## autres
 ### titre
-Le nom de l'image. Un nom correct et détaillé améliore l'efficacité du référencement
+Le nom de l'image. Un nom correct et détaillé améliore l'efficacité du référencement.
 
 ### src
-Adresse de l'image dans les fichiers. Doit commencer par `/assets/images` .
+Adresse de l'image dans les fichiers. Doit commencer par `/assets/images`.
 
 ### href
 Lien vers lequel les utilisateurs vont arriver en cliquant sur l'image. Le lien s'ouvre automatiquement vers un nouvel onglet.
