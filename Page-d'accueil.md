@@ -16,7 +16,7 @@ News
 
 [Banner](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Banner-anniversaire)
 
-Nos activités
+[Nos activités](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Nos-activit%C3%A9s)
 
 Partenaires
 
