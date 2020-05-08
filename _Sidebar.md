@@ -1,6 +1,6 @@
 [Accueil](https://github.com/Le-CFS/Le-CFS.github.io/wiki/Page-d'accueil)
 
-News
+[News](https://github.com/Le-CFS/Le-CFS.github.io/wiki/News)
 
 Stages
 
